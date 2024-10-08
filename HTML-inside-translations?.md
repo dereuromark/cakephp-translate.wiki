@@ -6,7 +6,13 @@ NOT SO GOOD
 <?= __('The <strong>all-in-one</strong> platform') ?>
 ```
 
-BETTER
+BETTER - if the order usually stays the same or can be controlled using {0} placeholder
 ```php
 <?= __('The {0} platform', '<strong>' . __('all-in-one') . '</strong>') ?>
 ```
+
+ALTERNATIVE using an abstraction like bbcode:
+```php
+<?= __('The [b]all-in-one[/b] platform') ?>
+```
+
